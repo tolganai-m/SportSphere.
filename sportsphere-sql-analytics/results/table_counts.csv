@@ -1,0 +1,16 @@
+﻿table_name,row_count
+sports,10
+facilities,12
+coaches,20
+athletes,180
+teams,24
+team_members,360
+competition_categories,20
+competitions,50
+results,400
+training_sessions,700
+attendance,1400
+awards,150
+memberships,360
+payments,420
+medical_clearances,200
